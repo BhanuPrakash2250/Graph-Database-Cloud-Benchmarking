@@ -1,0 +1,6 @@
+neo4j>=5.20,<7
+python-dotenv>=1.0,<2
+redis>=5.0,<7
+python-arango>=8.2,<9
+pandas>=2.2,<4
+matplotlib>=3.8,<4

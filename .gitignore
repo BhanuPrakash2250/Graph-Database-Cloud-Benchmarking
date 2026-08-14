@@ -4,10 +4,6 @@ __pycache__/
 *.pyc
 data/*.gz
 data/edges.csv
-data/dataset_metadata.json
-results/*.csv
-results/*.json
-charts/*.png
 
 *.pyo
 .pytest_cache/

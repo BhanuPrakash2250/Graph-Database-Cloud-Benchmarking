@@ -1,0 +1,99 @@
+
+
+{
+  "platform": "cognodb",
+  "dataset": {
+    "source": "SNAP soc-Epinions1",
+    "source_page": "https://snap.stanford.edu/data/soc-Epinions1.html",
+    "direct_file": "https://snap.stanford.edu/data/soc-Epinions1.txt.gz",
+    "sampling_rule": "First 120000 source edges, then deterministic sort/deduplicate",
+    "relationship_count": 120000,
+    "node_count": 12399
+  },
+  "settings": {
+    "iterations": 100,
+    "warmup": 20,
+    "concurrency": 10,
+    "mixed_operations": 300,
+    "seed": 42
+  },
+  "results": [
+    {
+      "platform": "cognodb",
+      "workload": "1-hop",
+      "count": 100,
+      "mean_ms": 364.5327369993902,
+      "p50_ms": 383.74054999439977,
+      "p95_ms": 418.49860998481745,
+      "min_ms": 307.5402000104077,
+      "max_ms": 508.88699997449294,
+      "errors": []
+    },
+    {
+      "platform": "cognodb",
+      "workload": "2-hop",
+      "count": 100,
+      "mean_ms": 383.03684199927375,
+      "p50_ms": 399.88564999657683,
+      "p95_ms": 450.8978449972345,
+      "min_ms": 305.67239999072626,
+      "max_ms": 720.8079999836627,
+      "errors": []
+    },
+    {
+      "platform": "cognodb",
+      "workload": "3-hop",
+      "count": 100,
+      "mean_ms": 373.60745999903884,
+      "p50_ms": 403.8718000083463,
+      "p95_ms": 421.5831750014331,
+      "min_ms": 304.1580999852158,
+      "max_ms": 675.5667999968864,
+      "errors": []
+    },
+    {
+      "platform": "cognodb",
+      "workload": "point-lookup",
+      "count": 100,
+      "mean_ms": 373.81236599729164,
+      "p50_ms": 399.80099999229424,
+      "p95_ms": 422.4003649869701,
+      "min_ms": 304.0419000026304,
+      "max_ms": 516.1246999923605,
+      "errors": []
+    },
+    {
+      "platform": "cognodb",
+      "workload": "filtered-lookup",
+      "count": 100,
+      "mean_ms": 362.8299940007855,
+      "p50_ms": 322.44859999627806,
+      "p95_ms": 431.34416500251973,
+      "min_ms": 306.03860001428984,
+      "max_ms": 723.446399992099,
+      "errors": []
+    },
+    {
+      "platform": "cognodb",
+      "workload": "aggregation",
+      "count": 100,
+      "mean_ms": 351.39881900016917,
+      "p50_ms": 322.4582999973791,
+      "p95_ms": 408.6671450175345,
+      "min_ms": 313.9708999951836,
+      "max_ms": 436.08600000152364,
+      "errors": []
+    },
+    {
+      "platform": "cognodb",
+      "workload": "mixed-workload",
+      "concurrency": 10,
+      "read_ratio": 0.7,
+      "write_ratio": 0.3,
+      "completed_operations": 300,
+      "elapsed_seconds": 55.3642273999867,
+      "throughput_qps": 5.418661364722161,
+      "errors": []
+    }
+  ]
+}

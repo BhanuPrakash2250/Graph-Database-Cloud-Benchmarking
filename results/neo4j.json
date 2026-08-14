@@ -1,0 +1,97 @@
+{
+  "platform": "neo4j",
+  "dataset": {
+    "source": "SNAP soc-Epinions1",
+    "source_page": "https://snap.stanford.edu/data/soc-Epinions1.html",
+    "direct_file": "https://snap.stanford.edu/data/soc-Epinions1.txt.gz",
+    "sampling_rule": "First 120000 source edges, then deterministic sort/deduplicate",
+    "relationship_count": 120000,
+    "node_count": 12399
+  },
+  "settings": {
+    "iterations": 100,
+    "warmup": 20,
+    "concurrency": 10,
+    "mixed_operations": 300,
+    "seed": 42
+  },
+  "results": [
+    {
+      "platform": "neo4j",
+      "workload": "1-hop",
+      "count": 100,
+      "mean_ms": 71.72842300060438,
+      "p50_ms": 72.48310001159552,
+      "p95_ms": 75.63541000126861,
+      "min_ms": 62.70030001178384,
+      "max_ms": 81.63609998882748,
+      "errors": []
+    },
+    {
+      "platform": "neo4j",
+      "workload": "2-hop",
+      "count": 100,
+      "mean_ms": 72.96688099973835,
+      "p50_ms": 71.99114999093581,
+      "p95_ms": 75.83294000214664,
+      "min_ms": 61.74880001344718,
+      "max_ms": 212.51109999138862,
+      "errors": []
+    },
+    {
+      "platform": "neo4j",
+      "workload": "3-hop",
+      "count": 100,
+      "mean_ms": 74.92833400116069,
+      "p50_ms": 72.11009999446105,
+      "p95_ms": 75.59799501032103,
+      "min_ms": 63.79519999609329,
+      "max_ms": 469.8379000183195,
+      "errors": []
+    },
+    {
+      "platform": "neo4j",
+      "workload": "point-lookup",
+      "count": 100,
+      "mean_ms": 75.38227199955145,
+      "p50_ms": 71.95674999093171,
+      "p95_ms": 73.99519999016775,
+      "min_ms": 63.06190000032075,
+      "max_ms": 528.0745000054594,
+      "errors": []
+    },
+    {
+      "platform": "neo4j",
+      "workload": "filtered-lookup",
+      "count": 100,
+      "mean_ms": 76.72974700137274,
+      "p50_ms": 73.32374999532476,
+      "p95_ms": 77.06026998348534,
+      "min_ms": 65.24799999897368,
+      "max_ms": 450.55389998015016,
+      "errors": []
+    },
+    {
+      "platform": "neo4j",
+      "workload": "aggregation",
+      "count": 100,
+      "mean_ms": 76.95107100036694,
+      "p50_ms": 72.85525000770576,
+      "p95_ms": 78.6378950215294,
+      "min_ms": 68.42189998133108,
+      "max_ms": 465.56589999818243,
+      "errors": []
+    },
+    {
+      "platform": "neo4j",
+      "workload": "mixed-workload",
+      "concurrency": 10,
+      "read_ratio": 0.7,
+      "write_ratio": 0.3,
+      "completed_operations": 300,
+      "elapsed_seconds": 3.234350699989591,
+      "throughput_qps": 92.75432005594368,
+      "errors": []
+    }
+  ]
+}

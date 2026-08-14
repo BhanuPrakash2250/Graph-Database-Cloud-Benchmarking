@@ -1,0 +1,97 @@
+{
+  "platform": "memgraph",
+  "dataset": {
+    "source": "SNAP soc-Epinions1",
+    "source_page": "https://snap.stanford.edu/data/soc-Epinions1.html",
+    "direct_file": "https://snap.stanford.edu/data/soc-Epinions1.txt.gz",
+    "sampling_rule": "First 120000 source edges, then deterministic sort/deduplicate",
+    "relationship_count": 120000,
+    "node_count": 12399
+  },
+  "settings": {
+    "iterations": 100,
+    "warmup": 20,
+    "concurrency": 10,
+    "mixed_operations": 300,
+    "seed": 42
+  },
+  "results": [
+    {
+      "platform": "memgraph",
+      "workload": "1-hop",
+      "count": 100,
+      "mean_ms": 209.9799399994663,
+      "p50_ms": 207.31435000197962,
+      "p95_ms": 224.1511350221117,
+      "min_ms": 205.593000020599,
+      "max_ms": 325.17289998941123,
+      "errors": []
+    },
+    {
+      "platform": "memgraph",
+      "workload": "2-hop",
+      "count": 100,
+      "mean_ms": 210.50416099984432,
+      "p50_ms": 207.34459998493548,
+      "p95_ms": 209.21044000569964,
+      "min_ms": 205.59189998311922,
+      "max_ms": 333.15079999738373,
+      "errors": []
+    },
+    {
+      "platform": "memgraph",
+      "workload": "3-hop",
+      "count": 100,
+      "mean_ms": 210.72719400021015,
+      "p50_ms": 207.4492499959888,
+      "p95_ms": 210.82580501533812,
+      "min_ms": 205.6641999806743,
+      "max_ms": 345.7650000054855,
+      "errors": []
+    },
+    {
+      "platform": "memgraph",
+      "workload": "point-lookup",
+      "count": 100,
+      "mean_ms": 208.2708760004607,
+      "p50_ms": 207.01305000693537,
+      "p95_ms": 208.89420498861,
+      "min_ms": 205.29919999535196,
+      "max_ms": 259.7548999765422,
+      "errors": []
+    },
+    {
+      "platform": "memgraph",
+      "workload": "filtered-lookup",
+      "count": 100,
+      "mean_ms": 209.76985799963586,
+      "p50_ms": 208.54600000893697,
+      "p95_ms": 209.52513999654911,
+      "min_ms": 207.24430002155714,
+      "max_ms": 315.684200002579,
+      "errors": []
+    },
+    {
+      "platform": "memgraph",
+      "workload": "aggregation",
+      "count": 100,
+      "mean_ms": 215.1741569992737,
+      "p50_ms": 210.89674999529961,
+      "p95_ms": 244.57714498275888,
+      "min_ms": 208.60030001495034,
+      "max_ms": 284.15099999983795,
+      "errors": []
+    },
+    {
+      "platform": "memgraph",
+      "workload": "mixed-workload",
+      "concurrency": 10,
+      "read_ratio": 0.7,
+      "write_ratio": 0.3,
+      "completed_operations": 300,
+      "elapsed_seconds": 7.209279000002425,
+      "throughput_qps": 41.61303786410529,
+      "errors": []
+    }
+  ]
+}
